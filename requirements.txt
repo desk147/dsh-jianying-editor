@@ -1,0 +1,7 @@
+# Runtime dependencies of the DSH skill's Python helper.
+# Install into the runtime venv resolved by skills/jianying-editor/scripts/jy.cmd.
+pyJianYingDraft==0.3.1
+pymediainfo==8.0.0
+numpy==2.5.5
+Pillow==13.0.0
+imageio-ffmpeg==0.8.2

@@ -1,0 +1,20 @@
+# local runtime and virtual environments
+runtime/
+.venv/
+venv/
+
+# task / test artifacts (may contain personal media)
+.jy-jobs/
+.jy-requests/
+.jy-test/
+m0/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

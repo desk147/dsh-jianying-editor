@@ -1,0 +1,37 @@
+{
+  "name": "@local/jianying-editor-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH skill for creating old Jianying Pro 5.9 drafts with simple cuts and reference-video color matching.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/desk147/dsh-jianying-editor.git"
+  },
+  "homepage": "https://github.com/desk147/dsh-jianying-editor#readme",
+  "bugs": {
+    "url": "https://github.com/desk147/dsh-jianying-editor/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "ROADMAP.md",
+    "LICENSE",
+    "requirements.txt",
+    "locale/*.json",
+    "icon.svg",
+    "skills"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

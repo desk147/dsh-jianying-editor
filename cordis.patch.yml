@@ -1,0 +1,4 @@
+- insert:
+    - id: jianying-editor-skill
+      name: '@local/jianying-editor-skill'
+      config: {}

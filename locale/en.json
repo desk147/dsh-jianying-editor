@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Jianying editor",
+    "description": "Creates editable Jianying Pro 5.9 drafts from user-provided clips: trims, ordering, optional SRT subtitles, and reference-video color matching baked into intermediate clips. Requires old Jianying 5.9 and a local Python runtime. To use it, ask DSH to edit clips with Jianying and give media paths, a reference video, and a draft name. Analysis runs locally; this is not the Jianying AI color clone. It does not choose shots or export automatically. Open a new draft once in old Jianying to register it (first-open auto-save is expected)."
+  }
+}
